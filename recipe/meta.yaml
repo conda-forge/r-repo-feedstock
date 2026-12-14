@@ -3,7 +3,7 @@
 
 package:
   name: r-repo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c0e1dfc5b453f11b94b4531ce8d765d77ed8a37206acf04a93a95f46303f2d28
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
